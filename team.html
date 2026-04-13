@@ -9,21 +9,14 @@
     <meta name="description" content="Meet the KCF Team — the creative leaders and organizers behind the Kilifi Creek Festival.">
     <link rel="stylesheet" type="text/css" href="static/css/style.css">
     <link rel="preconnect" href="https://fonts.gstatic.com">
-    <link href="./fonts.googleapis.com/css2%EF%B9%96family=Fira+Sans+Condensed%EF%B9%95wght@100%EF%B9%94200%EF%B9%94300%EF%B9%94400%EF%B9%94500%EF%B9%94600%EF%B9%94700&amp;family=Playfair+Display%EF%B9%95wght@100%EF%B9%94200%EF%B9%94300%EF%B9%94400%EF%B9%94500%EF%B9%94600%EF%B9%94700&amp;family=Overpass%EF%B9%95wght@200%EF%B9%94300%EF%B9%94400%EF%B9%94600%EF%B9%94700&amp;display=swap.css" rel="stylesheet">
-    <link href="https://fonts.cdnfonts.com/css/snowmas" rel="stylesheet">
-    <link href="https://fonts.cdnfonts.com/css/playtime-with-hot-toddies" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
     <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.15.0/dist/cdn.min.js"></script>
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
         .reveal { opacity: 0; transform: translateY(40px); transition: opacity 0.8s ease, transform 0.8s ease; }
         .reveal.visible { opacity: 1; transform: translateY(0); }
-        .team-card {
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-        .team-card:hover {
-            transform: translateY(-6px);
-            box-shadow: 0 24px 48px -12px rgba(0,0,0,0.15);
-        }
+        .team-card { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .team-card:hover { transform: translateY(-6px); box-shadow: 0 24px 48px -12px rgba(0,0,0,0.15); }
     </style>
 </head>
 
@@ -50,59 +43,24 @@
                     </a>
                 </li>
             </ul>
-            <button id="menu-btn" class="md:hidden flex items-center text-white/80 hover:text-white p-2 transition-colors">
-                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-7 h-7"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" /></svg>
-            </button>
         </div>
     </nav>
-    <!-- Mobile Menu -->
-    <div id="mobile-menu" class="fixed inset-0 z-[100] bg-[#050505]/95 backdrop-blur-2xl flex flex-col items-center justify-center space-y-8 transform translate-x-full transition-transform duration-500 md:hidden">
-        <button id="menu-close" class="absolute top-8 right-8 text-white/50 hover:text-white p-2 transition-colors">
-            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-9 h-9"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
-        </button>
-        <a href="./index.html" class="text-xl font-medium text-white/70 hover:text-white uppercase tracking-[0.3em]">Home</a>
-        <a href="./about-us.html" class="text-xl font-medium text-white/70 hover:text-white uppercase tracking-[0.3em]">About</a>
-        <a href="./screenings.html" class="text-xl font-medium text-white/70 hover:text-white uppercase tracking-[0.3em]">Screenings</a>
-        <a href="./industry.html" class="text-xl font-medium text-white/70 hover:text-white uppercase tracking-[0.3em]">Industry</a>
-        <a href="./team.html" class="text-xl font-medium text-white/70 hover:text-white uppercase tracking-[0.3em]">Team</a>
-        <a href="./press.html" class="text-xl font-medium text-white/70 hover:text-white uppercase tracking-[0.3em]">Press</a>
-        <a href="./contact-us.html" class="text-xl font-medium text-white/70 hover:text-white uppercase tracking-[0.3em]">Contact</a>
-        <a href="https://filmfreeway.com/KilifiCreekFestival" target="_blank" class="px-10 py-4 bg-amber-600 text-white font-black tracking-[0.2em] rounded-[2px] shadow-xl mt-4 uppercase flex items-center gap-3"><span>&#127916;</span> SUBMIT FILM</a>
-    </div>
-    <script>
-        (function() {
-            let prevScrollPos = window.pageYOffset;
-            const navbar = document.getElementById("navbar");
-            if (navbar) { window.addEventListener('scroll', function() { let e = window.pageYOffset; if (prevScrollPos > e) { navbar.style.transform = "translateY(0)"; } else { if (e > 100) navbar.style.transform = "translateY(-100%)"; } prevScrollPos = e; }); }
-            const menuBtn = document.getElementById("menu-btn"), menuClose = document.getElementById("menu-close"), mobileMenu = document.getElementById("mobile-menu");
-            if (menuBtn && menuClose && mobileMenu) {
-                menuBtn.addEventListener("click", () => { mobileMenu.classList.remove("translate-x-full"); document.body.style.overflow = "hidden"; });
-                menuClose.addEventListener("click", () => { mobileMenu.classList.add("translate-x-full"); document.body.style.overflow = ""; });
-                mobileMenu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => { mobileMenu.classList.add("translate-x-full"); document.body.style.overflow = ""; }));
-            }
-        })();
-    </script>
 
-    <!-- Team Page Content -->
-    <section class="pt-28 pb-20 px-4">
+    <!-- Content -->
+    <section class="pt-32 pb-20 px-4">
         <div class="container mx-auto max-w-6xl">
-            <!-- Title -->
             <div class="text-center mb-20 reveal">
                 <h1 class="text-5xl md:text-6xl font-bold text-gray-900 mb-4" style="font-family: 'Times New Roman', Times, serif;">KCF TEAM</h1>
-                <div class="h-1.5 w-24 bg-yellow-500 mx-auto rounded-full"></div>
+                <div class="h-1.5 w-24 bg-amber-600 mx-auto rounded-full"></div>
             </div>
 
-            <!-- Team Members -->
             <div class="space-y-24">
-
-                <!-- 1. Kevin Mwachiro — Creative Director -->
+                <!-- 1. Kevin Mwachiro -->
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center reveal">
                     <div class="order-2 md:order-1">
                         <h3 class="text-3xl font-bold text-gray-900 mb-2">Kevin Mwachiro</h3>
-                        <p class="text-yellow-600 font-semibold text-lg mb-6 uppercase tracking-wider">Creative Director</p>
-                        <p class="text-gray-600 text-base leading-relaxed">
-                            A Kenyan writer, podcaster, queer activist, and journalist whose media and communications career spans more than two decades. Kevin brings a unique perspective to the festival, blending storytelling with activism and cultural preservation. As Creative Director, he shapes the artistic vision of KCF and ensures the festival remains a platform for diverse, meaningful narratives.
-                        </p>
+                        <p class="text-amber-600 font-semibold text-lg mb-6 uppercase tracking-wider">Creative Director</p>
+                        <p class="text-gray-600 text-base leading-relaxed">A Kenyan writer, podcaster, queer activist, and journalist whose media and communications career spans more than two decades. Kevin brings a unique perspective to the festival, blending storytelling with activism and cultural preservation. As Creative Director, he shapes the artistic vision of KCF and ensures the festival remains a platform for diverse, meaningful narratives.</p>
                     </div>
                     <div class="order-1 md:order-2">
                         <div class="team-card overflow-hidden rounded-2xl shadow-xl">
@@ -111,7 +69,7 @@
                     </div>
                 </div>
 
-                <!-- 2. Zippy Kimundu — Co-Founder -->
+                <!-- 2. ZIPPY KIMUNDU -->
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center reveal">
                     <div>
                         <div class="team-card overflow-hidden rounded-2xl shadow-xl">
@@ -119,22 +77,18 @@
                         </div>
                     </div>
                     <div>
-                        <h3 class="text-3xl font-bold text-gray-900 mb-2">Zippy Kimundu</h3>
-                        <p class="text-yellow-600 font-semibold text-lg mb-6 uppercase tracking-wider">Co-Founder</p>
-                        <p class="text-gray-600 text-base leading-relaxed">
-                            An award-winning Kenyan filmmaker who has worked in the global film industry for nearly two decades. Zippy is the founder of Afrofilms International, a production and distribution company dedicated to amplifying African stories on the world stage. Her expertise in curation, production, and international film networks is central to KCF's programming.
-                        </p>
+                        <h3 class="text-3xl font-bold text-gray-900 mb-2">ZIPPY KIMUNDU</h3>
+                        <p class="text-amber-600 font-semibold text-lg mb-6 uppercase tracking-wider">Co-Founder</p>
+                        <p class="text-gray-600 text-base leading-relaxed">An award-winning Kenyan filmmaker who has worked in the global film industry for nearly two decades. Zippy is the founder of Afrofilms International, a production and distribution company dedicated to amplifying African stories on the world stage. Her expertise in curation and international film networks is central to KCF's programming.</p>
                     </div>
                 </div>
 
-                <!-- 3. Mumo Liku — Co-Founder -->
+                <!-- 3. Mumo Liku -->
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center reveal">
                     <div class="order-2 md:order-1">
                         <h3 class="text-3xl font-bold text-gray-900 mb-2">Mumo Liku</h3>
-                        <p class="text-yellow-600 font-semibold text-lg mb-6 uppercase tracking-wider">Co-Founder</p>
-                        <p class="text-gray-600 text-base leading-relaxed">
-                            A multi-disciplinary trained director, producer and curator. Mumo co-founded the Baruu Collective and brings a wealth of experience in creative direction, event curation, and community engagement. His work bridges the gap between contemporary art and grassroots community participation.
-                        </p>
+                        <p class="text-amber-600 font-semibold text-lg mb-6 uppercase tracking-wider">Co-Founder</p>
+                        <p class="text-gray-600 text-base leading-relaxed">A multi-disciplinary trained director, producer, and curator. Mumo co-founded the Baruu Collective and brings wealth of experience in creative direction and event curation. His work bridges the gap between contemporary art and community participation.</p>
                     </div>
                     <div class="order-1 md:order-2">
                         <div class="team-card overflow-hidden rounded-2xl shadow-xl">
@@ -143,7 +97,7 @@
                     </div>
                 </div>
 
-                <!-- 4. Saitabao Kaiyare — Co-Founder -->
+                <!-- 4. Saitabao Kaiyare -->
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center reveal">
                     <div>
                         <div class="team-card overflow-hidden rounded-2xl shadow-xl">
@@ -152,55 +106,38 @@
                     </div>
                     <div>
                         <h3 class="text-3xl font-bold text-gray-900 mb-2">Saitabao Kaiyare</h3>
-                        <p class="text-yellow-600 font-semibold text-lg mb-6 uppercase tracking-wider">Co-Founder</p>
-                        <p class="text-gray-600 text-base leading-relaxed">
-                            A filmmaker from Kilifi, Kenya with a decade of experience in the film industry. Saitabao co-founded the Baruu Collective and is deeply connected to the coastal community. His local knowledge and filmmaking expertise ensure KCF stays true to its roots while reaching international audiences.
-                        </p>
+                        <p class="text-amber-600 font-semibold text-lg mb-6 uppercase tracking-wider">Co-Founder</p>
+                        <p class="text-gray-600 text-base leading-relaxed">A filmmaker from Kilifi, Kenya with a decade of experience in the film industry. Saitabao co-founded the Baruu Collective and is deeply connected to the coastal community. His local knowledge ensure KCF stays true to its roots.</p>
                     </div>
                 </div>
 
-                <!-- 5. Wakarima Wangui — Festival Manager -->
+                <!-- 5. Wakarima Wangui -->
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center reveal">
                     <div class="order-2 md:order-1">
                         <h3 class="text-3xl font-bold text-gray-900 mb-2">Wakarima Wangui</h3>
-                        <p class="text-yellow-600 font-semibold text-lg mb-6 uppercase tracking-wider">Festival Manager</p>
-                        <p class="text-gray-600 text-base leading-relaxed">
-                            Wakarima Wangui is the Festival Manager of Kilifi Creek Festival, bringing strong organizational and logistical expertise to the team. With a background in event management and a deep passion for arts and culture, she ensures the smooth execution of all festival activities — from venue coordination and scheduling to partnerships and on-the-ground operations.
-                        </p>
+                        <p class="text-amber-600 font-semibold text-lg mb-6 uppercase tracking-wider">Festival Manager</p>
+                        <p class="text-gray-600 text-base leading-relaxed">Wakarima Wangui is the Festival Manager of Kilifi Creek Festival, where she leads the festival’s complex operational and logistical framework. With an extensive background in event management and a career-long dedication to the arts and culture sector in East Africa, Wakarima ensures the seamless integration of KCF’s multi-venue programming. Her expertise spans partnership development, venue management, and on-the-ground volunteer coordination. Deeply committed to community-led initiatives, she plays a vital role in ensuring the festival’s sustainable growth and its meaningful engagement with the residents and ecosystems of Kilifi.</p>
                     </div>
                     <div class="order-1 md:order-2">
-                        <div class="team-card overflow-hidden rounded-2xl shadow-xl bg-gray-100 flex items-center justify-center aspect-[3/4]">
-                            <div class="text-center p-8">
-                                <div class="w-24 h-24 bg-yellow-100 rounded-full flex items-center justify-center mx-auto mb-4 border-2 border-yellow-300">
-                                    <svg class="w-12 h-12 text-yellow-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>
-                                </div>
-                                <p class="text-gray-500 text-sm font-medium">Photo coming soon</p>
-                            </div>
+                        <div class="team-card overflow-hidden rounded-2xl shadow-xl bg-gray-50 flex items-center justify-center aspect-[3/4]">
+                            <p class="text-gray-400 text-sm">Photo Coming Soon</p>
                         </div>
                     </div>
                 </div>
 
-                <!-- 6. Naomi Molilybo Ernst — Festival Coordinator -->
+                <!-- 6. Naomi Molilybo Ernst -->
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center reveal">
                     <div>
-                        <div class="team-card overflow-hidden rounded-2xl shadow-xl bg-gray-100 flex items-center justify-center aspect-[3/4]">
-                            <div class="text-center p-8">
-                                <div class="w-24 h-24 bg-yellow-100 rounded-full flex items-center justify-center mx-auto mb-4 border-2 border-yellow-300">
-                                    <svg class="w-12 h-12 text-yellow-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>
-                                </div>
-                                <p class="text-gray-500 text-sm font-medium">Photo coming soon</p>
-                            </div>
+                        <div class="team-card overflow-hidden rounded-2xl shadow-xl bg-gray-50 flex items-center justify-center aspect-[3/4]">
+                            <p class="text-gray-400 text-sm">Photo Coming Soon</p>
                         </div>
                     </div>
                     <div>
                         <h3 class="text-3xl font-bold text-gray-900 mb-2">Naomi Molilybo Ernst</h3>
-                        <p class="text-yellow-600 font-semibold text-lg mb-6 uppercase tracking-wider">Festival Coordinator</p>
-                        <p class="text-gray-600 text-base leading-relaxed">
-                            Naomi Molilybo Ernst serves as Festival Coordinator, managing the day-to-day coordination of festival programming and logistics. Her attention to detail and collaborative approach ensure that every aspect of the festival runs smoothly, from guest relations to technical execution.
-                        </p>
+                        <p class="text-amber-600 font-semibold text-lg mb-6 uppercase tracking-wider">Festival Coordinator</p>
+                        <p class="text-gray-600 text-base leading-relaxed">Naomi Molilybo Ernst serves as Festival Coordinator, managing the day-to-day coordination of festival programming and logistics. Her attention to detail and collaborative approach ensure that every aspect of the festival runs smoothly, from guest relations to technical execution.</p>
                     </div>
                 </div>
-
             </div>
         </div>
     </section>
@@ -219,6 +156,7 @@
         </div>
         <div class="text-sm lg:text-base text-center font-light tracking-widest uppercase text-white opacity-75 pb-10">&copy;2025 DESIGN BY TERRACE</div>
     </footer>
+
     <script>
         const observer = new IntersectionObserver((entries) => { entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); }); }, { threshold: 0.15 });
         document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
