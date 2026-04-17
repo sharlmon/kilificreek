@@ -192,7 +192,7 @@
     <!-- ═══════════════════════════════════════════════ -->
     <!-- HERO SECTION — Award Group Picture -->
     <!-- ═══════════════════════════════════════════════ -->
-    <div class="relative w-screen h-screen bg-[url('./image5.jpg')] bg-cover bg-center bg-fixed overflow-hidden flex flex-col items-center">
+    <div class="relative w-screen h-screen bg-[url('./home.jpg')] bg-cover bg-center bg-fixed overflow-hidden flex flex-col items-center">
         <!-- Overlay for better text legibility -->
         <div class="absolute inset-0 bg-gradient-to-b from-black/40 via-transparent to-black/70 pointer-events-none"></div>
         
@@ -219,9 +219,16 @@
     <!-- ═══════════════════════════════════════════════ -->
     <!-- LOGO REVEAL ON SCROLL -->
     <!-- ═══════════════════════════════════════════════ -->
-    <section class="py-24 bg-white">
-        <div class="container mx-auto px-6 text-center reveal">
-            <img src="./static/images/logo/logo.png" alt="KCF Logo" class="mx-auto h-32 md:h-44 mb-8 drop-shadow-xl">
+    <section class="py-32 relative overflow-hidden">
+        <!-- Premium Background: Mesh Gradient + Subtle Pattern -->
+        <div class="absolute inset-0 bg-[#fdfaf5]"></div>
+        <div class="absolute inset-0 opacity-[0.03]" style="background-image: radial-gradient(#000 0.5px, transparent 0.5px); background-size: 20px 20px;"></div>
+        <div class="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-gray-200 to-transparent"></div>
+        <div class="absolute bottom-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-gray-200 to-transparent"></div>
+        
+        <div class="container mx-auto px-6 text-center relative z-10 reveal">
+            <img src="./static/images/logo/logo.png" alt="KCF Logo" class="mx-auto h-40 md:h-56 lg:h-64 mb-4 drop-shadow-2xl transition-transform hover:scale-105 duration-700">
+            <p class="text-[10px] uppercase tracking-[0.6em] text-gray-400 font-bold">Artist-Led &bull; Community-Rooted</p>
         </div>
     </section>
 
@@ -311,9 +318,9 @@
         <div class="container max-w-4xl mx-auto text-center reveal">
             <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-8 tracking-tight" style="font-family: 'Times New Roman', Times, serif;">CALL FOR SUBMISSIONS</h2>
             <div class="w-24 h-1 bg-yellow-600 mx-auto mb-12 rounded-full"></div>
-            <!-- Submission Flyer Placeholder -->
-            <div class="max-w-2xl mx-auto mb-10 rounded-3xl overflow-hidden shadow-2xl border border-gray-100">
-                <img src="./static/images/110.png" alt="KCF Call for Submissions Flyer" class="w-full object-contain">
+            <!-- Submission Flyer -->
+            <div class="max-w-2xl mx-auto mb-10 rounded-3xl overflow-hidden shadow-2xl border border-gray-100 ring-1 ring-black/5">
+                <img src="./Call for submissions.png" alt="KCF Call for Submissions Flyer" class="w-full object-contain">
             </div>
             <p class="text-gray-700 text-lg md:text-xl mb-10 leading-relaxed">
                 Filmmakers are invited to submit their work to KCF via <a href="https://filmfreeway.com/KilifiCreekFestival" target="_blank" class="text-yellow-700 underline underline-offset-4 hover:text-yellow-500 font-semibold transition-colors">FilmFreeway</a>.
