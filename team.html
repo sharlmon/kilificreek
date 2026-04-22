@@ -9,7 +9,8 @@
     <meta name="description" content="Meet the KCF Team — the creative leaders and organizers behind the Kilifi Creek Festival.">
     <link rel="stylesheet" type="text/css" href="static/css/style.css">
     <link rel="preconnect" href="https://fonts.gstatic.com">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link href="static/css/google-fonts.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@900&display=swap" rel="stylesheet">
     <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.15.0/dist/cdn.min.js"></script>
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
@@ -46,8 +47,51 @@
         </div>
     </nav>
 
-    <!-- Content -->
-    <section class="pt-32 pb-20 px-4">
+    <!-- ═══════════════════════════════════════════════ -->
+    <!-- HERO SECTION -->
+    <!-- ═══════════════════════════════════════════════ -->
+    <div class="relative w-screen h-80 bg-[url('./image5.jpg')] bg-cover bg-center bg-fixed overflow-hidden flex flex-col items-center">
+        <!-- Overlay for better text legibility -->
+        <div class="absolute inset-0 bg-gradient-to-b from-black/40 via-transparent to-black/70 pointer-events-none"></div>
+
+        <!-- Date in the right top corner -->
+        <div class="absolute top-24 right-8 md:right-16 lg:right-24 z-30 text-right">
+            <p class="text-white text-lg md:text-2xl font-bold tracking-[0.2em] mb-1 drop-shadow-2xl" style="font-family: 'Times New Roman', Times, serif; text-shadow: 0 4px 20px rgba(0,0,0,0.8);">23 - 31 OCTOBER 2026</p>
+            <p class="text-white/90 text-[10px] md:text-xs uppercase tracking-[0.4em] font-medium" style="text-shadow: 0 2px 10px rgba(0,0,0,0.8);">Kilifi Creek, Kenya</p>
+        </div>
+
+        <!-- Hero Brand Lockup — KILIFI CREEK | Logo | FESTIVAL -->
+        <div class="absolute bottom-8 md:bottom-12 z-10 w-full px-6 md:px-16 flex justify-center">
+            <div class="flex items-center justify-between gap-3 md:gap-6 w-full max-w-4xl
+                        py-4 md:py-5 px-6 md:px-8
+                        rounded-[28px]
+                        backdrop-blur-[14px]
+                        border border-white/20
+                        bg-black/25
+                        shadow-[0_8px_40px_rgba(0,0,0,0.5)]">
+
+                <!-- Left: KILIFI CREEK -->
+                <h1 class="hero-brand-text text-left leading-[0.9]">
+                    KILIFI<br>CREEK
+                </h1>
+
+                <!-- Centre: Badge Logo -->
+                <div class="flex-shrink-0 flex items-center justify-center">
+                    <img src="./static/images/logo/logo.png"
+                         alt="Kilifi Creek Festival Logo"
+                         class="w-12 md:w-20 lg:w-24 drop-shadow-2xl">
+                </div>
+
+                <!-- Right: FESTIVAL -->
+                <p class="hero-brand-text text-right leading-none">
+                    FESTIVAL
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header (Shifted padding down) -->
+    <section class="pt-20 pb-20 px-4">
         <div class="container mx-auto max-w-6xl">
             <div class="text-center mb-20 reveal">
                 <h1 class="text-5xl md:text-6xl font-bold text-gray-900 mb-4" style="font-family: 'Times New Roman', Times, serif;">KCF TEAM</h1>
@@ -67,7 +111,7 @@
                         </div>
                     </div>
                     <div class="max-w-3xl mx-auto text-gray-600 leading-relaxed text-center text-lg font-light">
-                        <p>Kevin Mwachiro is a Kenyan writer, podcaster, journalist, and queer activist. He has authored Invisible – Stories from Kenya’s Queer Community and was part of the editorial team for Boldly Queer – African Perspectives on Same-sex Sexuality and Gender Diversity. Kevin’s most recent work of fiction is the short story Number Sita, published in the anthology Nairobi Noir. His play, Thrashed, is part of the Goethe Institut’s “Six and the City” collection. In 2017, he launched a story-telling podcast called Nipe Story, which produces audio versions of short-story fictional stories from the African continent. Kevin is also a co-founder of the Out Film Festival, the first LGBTQI film festival in East Africa. He currently serves on the boards of PEMA Kenya, a grassroots LGBQTI organisation, and Amnesty International-Kenya.</p>
+                        <p>Kevin Mwachiro is a Kenyan writer, podcaster, journalist, and queer activist. He has authored Invisible - Stories from Kenya's Queer Community and was part of the editorial team for Boldly Queer - African Perspectives on Same-sex Sexuality and Gender Diversity. Kevin's most recent work of fiction is the short story Number Sita, published in the anthology Nairobi Noir. His play, Thrashed, is part of the Goethe Institut's "Six and the City" collection. In 2017, he launched a story-telling podcast called Nipe Story, which produces audio versions of short-story fictional stories from the African continent. Kevin is also a co-founder of the Out Film Festival, the first LGBTQI film festival in East Africa. He currently serves on the boards of PEMA Kenya, a grassroots LGBQTI organisation, and Amnesty International-Kenya.</p>
                     </div>
                 </div>
 
@@ -83,8 +127,8 @@
                         </div>
                     </div>
                     <div class="max-w-3xl mx-auto text-gray-600 leading-relaxed text-center text-lg font-light space-y-6">
-                        <p>Zippy Kimundu is an award-winning Kenyan Filmmaker who has been working in the global industry for nearly two decades. She holds a Masters in Fine Arts from New York University and has worked globally in over 20 countries. She co-directed a short Documentary, ‘a fork, a spoon & a KNIGHT’ with renowned Director Mira Nair, was the Assistant Editor on the Disney Film ‘Queen of Katwe’ and her short film 'Mercy' leads the 'Think Twice Movement'.</p>
-                        <p>Her award winning Feature Documentary ‘Our Land, Our Freedom’ premiered at IDFA/Sheffield in 2023 and her 2025 release ‘Widow Champion’ premiered at Hotdocs/Tribeca and continues to create global impact.</p>
+                        <p>Zippy Kimundu is an award-winning Kenyan Filmmaker who has been working in the global industry for nearly two decades. She holds a Masters in Fine Arts from New York University and has worked globally in over 20 countries. She co-directed a short Documentary, 'a fork, a spoon & a KNIGHT' with renowned Director Mira Nair, was the Assistant Editor on the Disney Film 'Queen of Katwe' and her short film 'Mercy' leads the 'Think Twice Movement'.</p>
+                        <p>Her award winning Feature Documentary 'Our Land, Our Freedom' premiered at IDFA/Sheffield in 2023 and her 2025 release 'Widow Champion' premiered at Hotdocs/Tribeca and continues to create global impact.</p>
                         <p>Zippy is a Sundance, Chicken & Egg, Logan Elevate/IDA, IDFA, Hotdocs, World Cinema Fund/ACP and Ford Foundation fellow, who has worked with numerous organisations including Universal studios, Nelson Mandela Foundation, Mastercard Foundation, UN, World Bank, US State Department, British council, BBC, Google, British Red Cross, among others.</p>
                         <p>She is the Creative Director, a Film Educator at <a href="https://www.illtellyoumystory.com" target="_blank" class="text-amber-600 hover:underline font-normal">https://www.illtellyoumystory.com</a>, the co-founder at <a href="https://www.terracekilifi.com" target="_blank" class="text-amber-600 hover:underline font-normal">www.terracekilifi.com</a> and Founder at <a href="https://www.afrofilmsinternational.com" target="_blank" class="text-amber-600 hover:underline font-normal">www.afrofilmsinternational.com</a>, a creative collective working to ignite socio-political consciousness and action, across continents.</p>
                     </div>
@@ -118,7 +162,7 @@
                         </div>
                     </div>
                     <div class="max-w-3xl mx-auto text-gray-600 leading-relaxed text-center text-lg font-light">
-                        <p>Saitabao Kaiyare often seen wearing jewellery traditional to his Maasai people, and symbols of ancestral calling and guidance, he holds a Certificate in Film Design, from Filmakademie, Baden-Württemberg, Germany and a BA in ICT from Kenya Methodist University. With an uproarious sense of humour that celebrates the absurd, Saita believes that playfulness and laughter are important tools to bring to work and life, especially when there are heavy topics at hand. He can be found eating Viazi Karai, biryani, Nyama choma, or taking walks among the trees.</p>
+                        <p>Saitabao Kaiyare often seen wearing jewellery traditional to his Maasai people, and symbols of ancestral calling and guidance, he holds a Certificate in Film Design, from Filmakademie, Baden-Wurttemberg, Germany and a BA in ICT from Kenya Methodist University. With an uproarious sense of humour that celebrates the absurd, Saita believes that playfulness and laughter are important tools to bring to work and life, especially when there are heavy topics at hand. He can be found eating Viazi Karai, biryani, Nyama choma, or taking walks among the trees.</p>
                     </div>
                 </div>
 
@@ -134,10 +178,10 @@
                         </div>
                     </div>
                     <div class="max-w-3xl mx-auto text-gray-600 leading-relaxed text-center text-lg font-light space-y-6">
-                        <p>Wakarima is an award-winning producer and storyteller with a Bachelor’s degree in Film and Theatre Arts. She is passionate about authentic African cinema and has dedicated her career to championing stories that reflect the richness, complexity and beauty of African life. Her mission is simple but powerful; to help bring African stories by us, for us to audiences across the continent and around the world.</p>
+                        <p>Wakarima is an award-winning producer and storyteller with a Bachelor's degree in Film and Theatre Arts. She is passionate about authentic African cinema and has dedicated her career to championing stories that reflect the richness, complexity and beauty of African life. Her mission is simple but powerful; to help bring African stories by us, for us to audiences across the continent and around the world.</p>
                         <p>Beyond the screen, Wakarima is a natural community builder who thrives on creating spaces where collaboration, creativity, and culture meet. She has extensive experience in festival management, having worked on several cultural and film events that celebrate African storytelling and talent such as Slum Film Festival, Udada Film Festival and KITFest. In addition to her work in festivals, she also teaches film and theatre arts, where she mentors young creatives and inspires the next generation of African storytellers.</p>
-                        <p>Whether she’s producing films, curating conversations, or amplifying the voices of fellow filmmakers, Wakarima brings warmth, vision, and purpose to everything she does.</p>
-                        <p>She’s thrilled to be part of the festival’s communications team this year and looks forward to a vibrant, connection-filled celebration of storytelling and creativity.</p>
+                        <p>Whether she's producing films, curating conversations, or amplifying the voices of fellow filmmakers, Wakarima brings warmth, vision, and purpose to everything she does.</p>
+                        <p>She's thrilled to be part of the festival's communications team this year and looks forward to a vibrant, connection-filled celebration of storytelling and creativity.</p>
                     </div>
                 </div>
 
@@ -172,7 +216,7 @@
                 <li><a href="./contact-us.html" class="text-sm font-normal text-gray-500 hover:underline">Contact</a></li>
             </ul>
         </div>
-        <div class="text-sm lg:text-base text-center font-light tracking-widest uppercase text-white opacity-75 pb-10">&copy;2025 DESIGN BY TERRACE</div>
+        <div class="text-sm lg:text-base text-center font-light tracking-widest uppercase text-white opacity-75 pb-10">&copy;2026 DESIGN BY TERRACE</div>
     </footer>
 
     <script>
@@ -180,4 +224,5 @@
         document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
     </script>
 </body>
+
 </html>

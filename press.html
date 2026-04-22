@@ -5,11 +5,12 @@
     <meta charset="UTF-8">
     <meta http-equiv="x-ua-compatible" content="ie=edge">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>Press — Kilifi Creek Festival</title>
+    <title>Press -- Kilifi Creek Festival</title>
     <meta name="description" content="KCF press coverage from digital media outlets including Sanaa Post, Sinema Focus, The Star, The Coast, and Hapa Kenya.">
     <link rel="stylesheet" type="text/css" href="static/css/style.css">
     <link rel="preconnect" href="https://fonts.gstatic.com">
-    <link href="./fonts.googleapis.com/css2%EF%B9%96family=Fira+Sans+Condensed%EF%B9%95wght@100%EF%B9%94200%EF%B9%94300%EF%B9%94400%EF%B9%94500%EF%B9%94600%EF%B9%94700&amp;family=Playfair+Display%EF%B9%95wght@100%EF%B9%94200%EF%B9%94300%EF%B9%94400%EF%B9%94500%EF%B9%94600%EF%B9%94700&amp;family=Overpass%EF%B9%95wght@200%EF%B9%94300%EF%B9%94400%EF%B9%94600%EF%B9%94700&amp;display=swap.css" rel="stylesheet">
+    <link href="static/css/google-fonts.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@900&display=swap" rel="stylesheet">
     <link href="https://fonts.cdnfonts.com/css/snowmas" rel="stylesheet">
     <link href="https://fonts.cdnfonts.com/css/playtime-with-hot-toddies" rel="stylesheet">
     <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.15.0/dist/cdn.min.js"></script>
@@ -85,11 +86,46 @@
         })();
     </script>
 
-    <!-- Hero -->
-    <div class="relative w-screen h-80 bg-[url('./imageB.jpg')] bg-cover bg-center bg-fixed text-center grid place-items-center pt-16">
-        <div class="absolute inset-0 bg-black/50"></div>
-        <div class="relative z-10 bg-white/20 backdrop-blur-2xl px-12 py-6 rounded-3xl border border-white/20 shadow-2xl">
-            <h1 class="text-white text-center text-5xl md:text-6xl lg:text-7xl font-bold" style="font-family: 'Times New Roman', Times, serif;">Press</h1>
+    <!-- ═══════════════════════════════════════════════ -->
+    <!-- HERO SECTION -->
+    <!-- ═══════════════════════════════════════════════ -->
+    <div class="relative w-screen h-80 bg-[url('./imageB.jpg')] bg-cover bg-center bg-fixed overflow-hidden flex flex-col items-center">
+        <!-- Overlay for better text legibility -->
+        <div class="absolute inset-0 bg-gradient-to-b from-black/40 via-transparent to-black/70 pointer-events-none"></div>
+
+        <!-- Date in the right top corner -->
+        <div class="absolute top-24 right-8 md:right-16 lg:right-24 z-30 text-right">
+            <p class="text-white text-lg md:text-2xl font-bold tracking-[0.2em] mb-1 drop-shadow-2xl" style="font-family: 'Times New Roman', Times, serif; text-shadow: 0 4px 20px rgba(0,0,0,0.8);">23 - 31 OCTOBER 2026</p>
+            <p class="text-white/90 text-[10px] md:text-xs uppercase tracking-[0.4em] font-medium" style="text-shadow: 0 2px 10px rgba(0,0,0,0.8);">Kilifi Creek, Kenya</p>
+        </div>
+
+        <!-- Hero Brand Lockup — KILIFI CREEK | Logo | FESTIVAL -->
+        <div class="absolute bottom-8 md:bottom-12 z-10 w-full px-6 md:px-16 flex justify-center">
+            <div class="flex items-center justify-between gap-3 md:gap-6 w-full max-w-4xl
+                        py-4 md:py-5 px-6 md:px-8
+                        rounded-[28px]
+                        backdrop-blur-[14px]
+                        border border-white/20
+                        bg-black/25
+                        shadow-[0_8px_40px_rgba(0,0,0,0.5)]">
+
+                <!-- Left: KILIFI CREEK -->
+                <h1 class="hero-brand-text text-left leading-[0.9]">
+                    KILIFI<br>CREEK
+                </h1>
+
+                <!-- Centre: Badge Logo -->
+                <div class="flex-shrink-0 flex items-center justify-center">
+                    <img src="./static/images/logo/logo.png"
+                         alt="Kilifi Creek Festival Logo"
+                         class="w-12 md:w-20 lg:w-24 drop-shadow-2xl">
+                </div>
+
+                <!-- Right: FESTIVAL -->
+                <p class="hero-brand-text text-right leading-none">
+                    FESTIVAL
+                </p>
+            </div>
         </div>
     </div>
 
@@ -176,7 +212,7 @@
                 <li><a href="./contact-us.html" class="text-sm font-normal text-gray-500 hover:underline">Contact</a></li>
             </ul>
         </div>
-        <div class="text-sm lg:text-base text-center font-light tracking-widest uppercase text-white opacity-75 pb-10">&copy;2025 DESIGN BY TERRACE</div>
+        <div class="text-sm lg:text-base text-center font-light tracking-widest uppercase text-white opacity-75 pb-10">&copy;2026 DESIGN BY TERRACE</div>
     </footer>
     <script>
         const observer = new IntersectionObserver((entries) => { entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); }); }, { threshold: 0.15 });
@@ -184,3 +220,4 @@
     </script>
 </body>
 </html>
+

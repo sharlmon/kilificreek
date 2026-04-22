@@ -8,7 +8,7 @@
     <title>Kilifi Creek Festival | Events</title>
     <link rel="stylesheet" type="text/css" href="static/css/style.css">
     <link rel="preconnect" href="https://fonts.gstatic.com">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@900&display=swap" rel="stylesheet">
     <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.15.0/dist/cdn.min.js"></script>
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
@@ -57,10 +57,47 @@
         <a href="https://filmfreeway.com/KilifiCreekFestival" target="_blank" class="px-10 py-4 bg-amber-600 text-white font-black tracking-[0.2em] rounded-[2px] shadow-xl mt-4 uppercase flex items-center gap-3"><span>&#127916;</span> SUBMIT FILM</a>
     </div>
 
-    <!-- Hero Section -->
-    <div class="relative w-full h-[40vh] bg-[url(https://i.postimg.cc/FsX4YvVB/IMG-6044.jpg)] bg-cover bg-center bg-fixed flex items-center justify-center">
-        <div class="absolute inset-0 bg-white/60 backdrop-blur-[2px]"></div>
-        <h1 class="relative text-5xl md:text-7xl font-bold tracking-tighter text-gray-900" style="font-family: 'Times New Roman', Times, serif;">EVENTS</h1>
+    <!-- ═══════════════════════════════════════════════ -->
+    <!-- HERO SECTION -->
+    <!-- ═══════════════════════════════════════════════ -->
+    <div class="relative w-screen h-80 bg-[url('https://i.postimg.cc/FsX4YvVB/IMG-6044.jpg')] bg-cover bg-center bg-fixed overflow-hidden flex flex-col items-center">
+        <!-- Overlay for better text legibility -->
+        <div class="absolute inset-0 bg-gradient-to-b from-black/40 via-transparent to-black/70 pointer-events-none"></div>
+
+        <!-- Date in the right top corner -->
+        <div class="absolute top-24 right-8 md:right-16 lg:right-24 z-30 text-right">
+            <p class="text-white text-lg md:text-2xl font-bold tracking-[0.2em] mb-1 drop-shadow-2xl" style="font-family: 'Times New Roman', Times, serif; text-shadow: 0 4px 20px rgba(0,0,0,0.8);">23 - 31 OCTOBER 2026</p>
+            <p class="text-white/90 text-[10px] md:text-xs uppercase tracking-[0.4em] font-medium" style="text-shadow: 0 2px 10px rgba(0,0,0,0.8);">Kilifi Creek, Kenya</p>
+        </div>
+
+        <!-- Hero Brand Lockup — KILIFI CREEK | Logo | FESTIVAL -->
+        <div class="absolute bottom-8 md:bottom-12 z-10 w-full px-6 md:px-16 flex justify-center">
+            <div class="flex items-center justify-between gap-3 md:gap-6 w-full max-w-4xl
+                        py-4 md:py-5 px-6 md:px-8
+                        rounded-[28px]
+                        backdrop-blur-[14px]
+                        border border-white/20
+                        bg-black/25
+                        shadow-[0_8px_40px_rgba(0,0,0,0.5)]">
+
+                <!-- Left: KILIFI CREEK -->
+                <h1 class="hero-brand-text text-left leading-[0.9]">
+                    KILIFI<br>CREEK
+                </h1>
+
+                <!-- Centre: Badge Logo -->
+                <div class="flex-shrink-0 flex items-center justify-center">
+                    <img src="./static/images/logo/logo.png"
+                         alt="Kilifi Creek Festival Logo"
+                         class="w-12 md:w-20 lg:w-24 drop-shadow-2xl">
+                </div>
+
+                <!-- Right: FESTIVAL -->
+                <p class="hero-brand-text text-right leading-none">
+                    FESTIVAL
+                </p>
+            </div>
+        </div>
     </div>
 
     <!-- Events Content -->
@@ -75,8 +112,8 @@
                     <h3 class="text-2xl font-bold text-gray-900 mb-3">Community Screenings</h3>
                     <p class="text-gray-600 mb-6 leading-relaxed">Join us for outdoor cinema experiences along the creek. Experimental and local narratives on the big screen.</p>
                     <div class="flex items-center gap-4 text-sm text-gray-500 border-t border-gray-50 pt-6">
-                        <span class="flex items-center gap-2">📅 Oct 23-31, 2026</span>
-                        <span class="flex items-center gap-2">📍 Various Locations</span>
+                        <span class="flex items-center gap-2">ðŸ“… Oct 23-31, 2026</span>
+                        <span class="flex items-center gap-2">ðŸ“ Various Locations</span>
                     </div>
                 </div>
             </div>
@@ -90,8 +127,8 @@
                     <h3 class="text-2xl font-bold text-gray-900 mb-3">Industry Masterclasses</h3>
                     <p class="text-gray-600 mb-6 leading-relaxed">Direct engagement with global film professionals at Terrace Art Space. Pitching, editing, and distribution workshops.</p>
                     <div class="flex items-center gap-4 text-sm text-gray-500 border-t border-gray-50 pt-6">
-                        <span class="flex items-center gap-2">📅 Oct 24-28, 2026</span>
-                        <span class="flex items-center gap-2">📍 Terrace Art Space</span>
+                        <span class="flex items-center gap-2">ðŸ“… Oct 24-28, 2026</span>
+                        <span class="flex items-center gap-2">ðŸ“ Terrace Art Space</span>
                     </div>
                 </div>
             </div>
@@ -118,7 +155,7 @@
             </ul>
         </div>
         <div class="text-sm lg:text-base text-center font-light tracking-widest uppercase text-white opacity-75 pb-10">
-            &copy;2025 DESIGN BY TERRACE</div>
+            &copy;2026 DESIGN BY TERRACE</div>
     </footer>
 
     <script>
@@ -136,3 +173,4 @@
     </script>
 </body>
 </html>
+

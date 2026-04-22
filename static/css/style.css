@@ -90,6 +90,18 @@
     --default-mono-font-family: var(--font-mono);
   }
 }
+
+/* Hero Brand Lockup Typography */
+.hero-brand-text {
+    font-family: 'Playfair Display', 'Baskerville', 'Times New Roman', serif;
+    font-weight: 900;
+    font-size: clamp(1.2rem, 4vw, 3rem);
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-shadow: 0 4px 24px rgba(0,0,0,0.7), 0 1px 3px rgba(0,0,0,0.9);
+    flex: 1;
+}
 @layer base {
   *, ::after, ::before, ::backdrop, ::file-selector-button {
     box-sizing: border-box;
