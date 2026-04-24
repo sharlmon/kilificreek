@@ -257,19 +257,10 @@
         <div class="container mx-auto px-6 text-center relative z-10">
             <div class="flex flex-col items-center">
                 <!-- Creative Logo Placement -->
-                <div class="mb-12 relative">
+                <div class="relative">
                     <div class="absolute -inset-8 bg-amber-400/10 rounded-full blur-3xl animate-pulse"></div>
                     <img src="./static/images/logo/logo.png" alt="KCF Logo" class="relative w-32 md:w-40 lg:w-48 drop-shadow-xl animate-float">
                 </div>
-                
-                <!-- Divider -->
-                <div class="flex items-center gap-4 mb-8 opacity-20">
-                    <div class="w-12 h-px bg-gray-900"></div>
-                    <div class="w-1 h-1 rounded-full bg-gray-900"></div>
-                    <div class="w-12 h-px bg-gray-900"></div>
-                </div>
-
-                <p class="text-[10px] md:text-xs uppercase tracking-[0.8em] text-gray-500 font-bold ml-[0.8em]">Artist-Led &bull; Community-Rooted</p>
             </div>
         </div>
     </section>
@@ -279,10 +270,17 @@
     <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
     <section class="relative w-full min-h-[70vh] bg-[url(./image4.jpg)] bg-cover bg-center bg-fixed flex items-center justify-center">
         <div class="absolute inset-0 bg-black/50"></div>
-        <div class="relative z-10 max-w-4xl mx-auto text-center px-6 py-20 reveal">
-            <p class="text-white text-xl md:text-2xl lg:text-3xl leading-relaxed font-light italic" style="font-family: 'Times New Roman', Times, serif;">
+        <div class="relative z-10 max-w-4xl mx-auto text-center px-6 py-20 flex flex-col items-center justify-center">
+            <p class="text-white text-xl md:text-2xl lg:text-3xl leading-relaxed font-light italic reveal" style="font-family: 'Times New Roman', Times, serif;">
                 "Water is Memory, Movement, and Magic. Drawing on the rhythm of the tides, the festival celebrates the power of art to revive, reconnect, and regenerate."
             </p>
+            
+            <!-- Seamless Logo Integration -->
+            <div class="mt-12 md:mt-14 reveal" style="transition-duration: 1.2s; transition-delay: 200ms;">
+                <img src="./static/images/logo/logo.png" 
+                     alt="Kilifi Creek Arts Festival Logo" 
+                     class="w-[180px] md:w-[240px] h-auto object-contain opacity-90 drop-shadow-[0_4px_24px_rgba(255,255,255,0.12)] transition-opacity duration-700 hover:opacity-100">
+            </div>
         </div>
     </section>
 
@@ -305,24 +303,7 @@
     <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
     <!-- THREE VISUALS SECTION -->
     <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
-    <section class="py-16 px-6 bg-gray-50 border-y border-gray-100">
-        <div class="container max-w-7xl mx-auto">
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 reveal">
-                <!-- Interview / Talking picture -->
-                <div class="group overflow-hidden rounded-2xl shadow-xl">
-                    <img src="./homepage/Picture1.png" alt="Interview at KCF" class="w-full h-80 object-cover transition-transform duration-500 group-hover:scale-105">
-                </div>
-                <!-- Boat / Water picture -->
-                <div class="group overflow-hidden rounded-2xl shadow-xl">
-                    <img src="./homepage/Picture2.png" alt="Dhow on Kilifi Creek" class="w-full h-80 object-cover transition-transform duration-500 group-hover:scale-105">
-                </div>
-                <!-- Screening picture -->
-                <div class="group overflow-hidden rounded-2xl shadow-xl">
-                    <img src="./homepage/Picture3.png" alt="Outdoor screening" class="w-full h-80 object-cover transition-transform duration-500 group-hover:scale-105">
-                </div>
-            </div>
-        </div>
-    </section>
+
 
     <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
     <!-- PARTNERS & BRANDS -- without  -->
@@ -386,7 +367,7 @@
                 <h2 class="font-bold text-2xl md:text-3xl lg:text-4xl mb-6 text-gray-900" style="font-family: 'Times New Roman', Times, serif;">Festival Team</h2>
                 <p class="font-light text-gray-600 text-sm md:text-base mb-6 leading-relaxed">The festival brings together global film leaders and local creatives, led by
                     renowned Kenyan filmmakers Zippy Kimundu (Afrofilms International), Saitabao Kaiyare and Mumo Liku
-                    (Baruu collective) and acclaimed author and activist Kevin Mwachiro as Creative Director.</p>
+                    (Baruu collective), Naomi Molilybo Ernst, Wakarima Wangui, and acclaimed author and activist Kevin Mwachiro as Festival Director.</p>
                 <a href="./team.html"
                     class="inline-block border-2 border-yellow-800 font-light text-yellow-800 text-sm uppercase tracking-widest py-3 px-8 hover:bg-yellow-800 hover:text-white transition-all duration-300">READ MORE</a>
             </div>

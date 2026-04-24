@@ -9,20 +9,68 @@
     <link rel="stylesheet" type="text/css" href="static/css/style.css">
     <link rel="preconnect" href="https://fonts.gstatic.com">
     <link
-        href="./fonts.googleapis.com/css2%EF%B9%96family=Fira+Sans+Condensed%EF%B9%95wght@100%EF%B9%94200%EF%B9%94300%EF%B9%94400%EF%B9%94500%EF%B9%94600%EF%B9%94700&amp;family=Playfair+Display%EF%B9%95wght@100%EF%B9%94200%EF%B9%94300%EF%B9%94400%EF%B9%94500%EF%B9%94600%EF%B9%94700&amp;family=Overpass%EF%B9%95wght@200%EF%B9%94300%EF%B9%94400%EF%B9%94600%EF%B9%94700&amp;display=swap.css"
+        href="static/css/google-fonts.css"
         rel="stylesheet">
     <link href="https://fonts.cdnfonts.com/css/snowmas" rel="stylesheet">
     <link href="https://fonts.cdnfonts.com/css/playtime-with-hot-toddies" rel="stylesheet">
     <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.15.0/dist/cdn.min.js"></script>
     <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            gold: '#D4AF37',
+                            dark: '#0a0a0a',
+                        }
+                    },
+                    fontFamily: { display: ['"Times New Roman"', 'serif'], heading: ['"Times New Roman"', 'serif'], body: ['"Times New Roman"', 'serif'] }
+                }
+            }
+        }
+    </script>
     <style>
+        /* Fluid Typography */
+        .fluid-heading-primary {
+            font-size: clamp(1.75rem, 6vw + 0.5rem, 4.5rem);
+            line-height: 1.1;
+            text-shadow: 2px 2px 3px rgba(0, 0, 0, 1);
+            position: relative;
+            z-index: 10;
+        }
+        .fluid-heading-secondary {
+            font-size: clamp(0.9rem, 3vw + 0.25rem, 1.75rem);
+            text-shadow: 2px 2px 3px rgba(0, 0, 0, 1);
+            position: relative;
+            z-index: 10;
+        }
+
+        /* Scroll Reveal */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Mobile Menu Overlay */
         .mobile-menu-overlay{position:fixed;inset:0;z-index:100;background:#1a1a1a;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:translateX(100%);transition:transform .35s cubic-bezier(.4,0,.2,1);pointer-events:none}
         .mobile-menu-overlay.open{transform:translateX(0);pointer-events:auto}
         .mobile-menu-overlay a{display:block;color:#fff;font-size:1.25rem;font-weight:600;text-transform:uppercase;letter-spacing:.08em;padding:1rem 2rem;text-align:center;transition:background .2s,color .2s;border-radius:6px;width:80%;max-width:320px}
         .mobile-menu-overlay a:hover,.mobile-menu-overlay a:focus{background:rgba(255,255,255,0.1)}
-        .mobile-menu-overlay .mobile-submit-btn { margin-top: 2rem; background: #facc15; color: #1a1a1a;padding:1rem 2.5rem;border-radius:6px;font-weight:700;letter-spacing:.06em}
-        .mobile-menu-overlay .mobile-submit-btn:hover{background:#facc15}
-        .mobile-menu-close{position:absolute;top:1.25rem;right:1.25rem;background:none;border:none;color:#fff;cursor:pointer;padding:.5rem}
+
+        @media (max-width: 768px) {
+            body { background-position: center top !important; }
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        .animate-float { animation: float 6s ease-in-out infinite; }
     </style>
 </head>
 
@@ -97,9 +145,9 @@
         <h1 class="text-4xl font-extrabold pb-6 text-gray-900" style="font-family: 'Times New Roman', Times, serif;">
             Our Cookie Policy
         </h1>
-        <h3 class="pb-6 font-bold text-yellow-500 text-xl leading-relaxed">We have developed this cookie policy (the “Cookie Policy”) in order to explain how we
+        <h3 class="pb-6 font-bold text-yellow-500 text-xl leading-relaxed">We have developed this cookie policy (the "Cookie Policy") in order to explain how we
             use cookies and
-            similar technologies (together, “Cookies”) on this website (the “Website”) and to demonstrate our firm
+            similar technologies (together, "Cookies") on this website (the "Website") and to demonstrate our firm
             commitment to the privacy of your personal information.</h3>
         <p class="pb-6 text-gray-600 leading-relaxed text-lg">The first time that you visit our Website, we notify you about our use of Cookies through a
             notification
@@ -115,7 +163,7 @@
             Cookies back to the website on each subsequent visit, allowing the website to recognise your computer or
             device. This recognition enables the website provider to observe your activity on the website, deliver a
             personalised, responsive service and improve the website.</p>
-        <p class="pb-4">Cookies can be ‘Session Cookies’ or ‘Persistent Cookies’. Session Cookies allow a website to
+        <p class="pb-4">Cookies can be "˜Session Cookies' or "˜Persistent Cookies'. Session Cookies allow a website to
             link a series of
             your actions during one browser session, for example to remember the items you have added to a shopping
             basket. Session Cookies expire after a browser session and are therefore not stored on your computer or
@@ -123,15 +171,15 @@
             be used when you make subsequent visits to the website, for example to remember your website preferences,
             such as language or font size.</p>
         <h2 class="pb-4 text-2xl">First and Third Party Cookies</h2>
-        <p class="pb-4">The Cookies placed on your computer or device include ‘First Party’ Cookies, meaning Cookies
+        <p class="pb-4">The Cookies placed on your computer or device include "˜First Party' Cookies, meaning Cookies
             that are placed
             there by us, or by third party service providers acting on our behalf. Where such Cookies are being managed
             by third parties, we only allow the third parties to use the Cookies for our purposes, as described in this
             Cookie Policy, and not for their own purposes.</p>
-        <p class="pb-4">The Cookies placed on your computer or device may also include ‘Third Party’ Cookies, meaning
+        <p class="pb-4">The Cookies placed on your computer or device may also include "˜Third Party' Cookies, meaning
             Cookies that
             are placed there by third parties. These Cookies may include third party advertisers who display adverts on
-            our Website and/or social network providers who provide ‘like’ or ‘share’ capabilities (see the above
+            our Website and/or social network providers who provide "˜like' or "˜share' capabilities (see the above
             section on Targeting or Advertising Cookies). They may also include third parties who provide video content
             which is embedded on our Website (such as YouTube). Please see the website terms and policies of these third
             parties for further information on their use of Cookies.</p>
@@ -139,8 +187,8 @@
             the breakdown
             below.</p>
         <h2 class="pb-4 text-2xl">Cookies We Use and Their Purpose</h2>
-        <p class="pb-4">We use three types of Cookies - ‘Strictly Necessary’ Cookies, ‘Performance’ Cookies and
-            ‘Functionality’
+        <p class="pb-4">We use three types of Cookies - "˜Strictly Necessary' Cookies, "˜Performance' Cookies and
+            "˜Functionality'
             Cookies. Each type of Cookies and the purposes for which we use them are described in this section.</p>
         <!-- OneTrust Cookies Settings button start -->
         <p><button id="ot-sdk-btn" class="ot-sdk-show-settings">Cookie Settings</button></p>
@@ -165,8 +213,8 @@
             with some services or features of the Website.</p>
         <h2 class="pb-4 text-2xl">Flash Cookies and How to Manage Them</h2>
         <p class="pb-4">We may provide videos and other content through the Website using Adobe Flash Player, which uses
-            ‘Flash
-            Cookies’ (also known as ‘Local Shared Objects’) to provide useful features such as auto-resume and the
+            "˜Flash
+            Cookies' (also known as "˜Local Shared Objects') to provide useful features such as auto-resume and the
             ability to save your preferences. Flash Cookies are placed on your computer or device in much the same as
             other Cookies. However, it is not possible to manage them in the same way through your internet browser
             settings. You can learn more about how to manage Flash Cookies on <a href="https://www.allaboutcookies.org/"
@@ -198,11 +246,23 @@
                 <li><a href="./press.html" class="text-sm font-normal text-gray-500 hover:underline mr-4 md:mr-6">Press</a></li>
                 <li><a href="./contact-us.html" class="text-sm font-normal text-gray-500 hover:underline">Contact</a></li>
             </ul>
+            <div class="flex sm:justify-center space-x-6">
+                <a href="#" class="text-gray-500 hover:text-gray-300">
+                    <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path fill-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" clip-rule="evenodd"></path>
+                    </svg>
+                </a>
+                <a href="#" class="text-gray-500 hover:text-gray-300">
+                    <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path fill-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 015.45 2.525c.636-.247 1.363-.416 2.427-.465C8.901 2.013 9.256 2 11.685 2h.63z" clip-rule="evenodd"></path>
+                    </svg>
+                </a>
+            </div>
         </div>
-        <div class="text-sm lg:text-base text-center font-light tracking-widest uppercase text-white opacity-75 pb-10">
-            &copy;2025 DESIGN BY TERRACE</div>
+        <div class="text-sm lg:text-base text-center font-light tracking-widest uppercase text-white opacity-75 pb-10">&copy;2026 DESIGN BY TERRACE</div>
     </footer>
     <script src="./static/js/alpine.js"></script>
 </body>
 
 </html>
+
